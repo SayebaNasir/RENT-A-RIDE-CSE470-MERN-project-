@@ -1,0 +1,1 @@
+Rent A Ride is an Online Car Rental Platform where anyone can book car at anywhere anytime from Bangladesh! I have used Mern stack with Tailwind CSS as a framework to build this project. This Webite has now four features: Servicepage or the Homepage, Cars Listing Page, Booking Option with Car Details, Browsing and Filter.
